@@ -1,4 +1,4 @@
-Welcome to the zhuyin wiki!
+# Welcome to the zhuyin wiki!
+## FAQ
 
-* FAQ
-* TOP aka. **T**arget **O**f **P**roject (目標專案)
+## TOP aka. **T**arget **O**f **P**roject (目標專案)
