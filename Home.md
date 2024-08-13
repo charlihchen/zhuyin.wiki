@@ -1,4 +1,4 @@
 Welcome to the zhuyin wiki!
 
 * FAQ
-* TOP aka. Target Of Project
+* TOP aka. **T**arget **O**f **P**roject
