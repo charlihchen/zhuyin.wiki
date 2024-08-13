@@ -5,7 +5,7 @@
 
 ## TOP aka. **T**arget **O**f **P**roject (目標專案)
 * To collect all zhuyin database on WWW
-### List Chinese alone with [Zhuyin] (Bopomofo)([注音]符號)(ㄅㄆㄇㄈ) web site:
+### List Chinese along with [Zhuyin] (Bopomofo)([注音]符號)(ㄅㄆㄇㄈ) web site:
 
 * https://dict.revised.moe.edu.tw/
 * https://dict.concised.moe.edu.tw/
