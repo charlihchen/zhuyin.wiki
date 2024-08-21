@@ -1,4 +1,4 @@
-# Welcome to the zhuyin wiki!
+# Welcome to the zhuyin (注音) wiki!
 ## FAQ:
 * [Why there is no database for Zhuyin alongside with Chinese character(s)?](https://github.com/charlihchen/zhuyin/wiki/Why-there-is-no-database-for-Zhuyin-alongside-with-Chinese-character(s)%3F)
 * [Why using zhuyin aka. bopomofo?](https://github.com/charlihchen/zhuyin/wiki/Why-using-zhuyin-aka.-bopomofo%3F) (為什麼要用注音又稱ㄅㄆㄇㄈ？)
