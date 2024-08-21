@@ -1,0 +1,5 @@
+# Q: Why using zhuyin aka. bopomofo?
+# A:
+<code>
+To help song writer to find a right word in Chinese for his/her creative lyric with rhythm on each end of sentence.
+</code>
